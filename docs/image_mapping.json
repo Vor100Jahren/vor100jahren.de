@@ -5126,5 +5126,54 @@
     "local_file": "Walter_Gempp.jpg",
     "local_path": "images/Walter_Gempp.jpg",
     "alt": "Walter Gempp"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Bundesarchiv_Bild_102-09381%2C_Rudolf_Wissel_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Bundesarchiv_Bild_102-09381%2C_Rudolf_Wissel_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Rudolf_Wissell.jpg",
+    "local_path": "images/Rudolf_Wissell.jpg",
+    "alt": "Rudolf Wissell"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD_%D0%9C._%D0%98._%281920%29.jpg/960px-%D0%9A%D0%B0%D0%BB%D0%B8%D0%BD%D0%B8%D0%BD_%D0%9C._%D0%98._%281920%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Michail_Iwanowitsch_Kalinin.jpg",
+    "local_path": "images/Michail_Iwanowitsch_Kalinin.jpg",
+    "alt": "Michail Iwanowitsch Kalinin"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/Sun_Chuanfang.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Sun_Chuanfang.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Sun_Chuanfang.jpg",
+    "local_path": "images/Sun_Chuanfang.jpg",
+    "alt": "Sun Chuanfang"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Emil_Warburg_%28BerlLeben_1900-02%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Emil_Warburg_%28BerlLeben_1900-02%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Emil_Warburg.jpg",
+    "local_path": "images/Emil_Warburg.jpg",
+    "alt": "Emil Warburg"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Hohnhorst_Nordgut_M%C3%BChlenmasch_6%4001.JPG/960px-Hohnhorst_Nordgut_M%C3%BChlenmasch_6%4001.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Rittergut.jpg",
+    "local_path": "images/Rittergut.jpg",
+    "alt": "Rittergut"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Braunschweig_Novemberrevolution_Delegation_Arbeiter-_und_Soldatenrat_8._Nov._1918_16_H_XVI_H_I_1918_%28Stadtarchiv_Braunschweig%29.jpg/960px-Braunschweig_Novemberrevolution_Delegation_Arbeiter-_und_Soldatenrat_8._Nov._1918_16_H_XVI_H_I_1918_%28Stadtarchiv_Braunschweig%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "August_Merges.jpg",
+    "local_path": "images/August_Merges.jpg",
+    "alt": "August Merges"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/The_British_Empire.png/960px-The_British_Empire.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Britisches_Weltreich.png",
+    "local_path": "images/Britisches_Weltreich.png",
+    "alt": "Britisches Weltreich"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/COLLECTIE_TROPENMUSEUM_Groepsportret_tijdens_een_ledenvergadering_van_de_Sarekat_Islam_%28SI%29_in_Kaliwoengoe_TMnr_60009089.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-COLLECTIE_TROPENMUSEUM_Groepsportret_tijdens_een_ledenvergadering_van_de_Sarekat_Islam_%28SI%29_in_Kaliwoengoe_TMnr_60009089.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Sarekat_Islam.jpg",
+    "local_path": "images/Sarekat_Islam.jpg",
+    "alt": "Sarekat Islam"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/3/3e/Einstein_1921_by_F_Schmutzer_-_restoration.jpg": {
+    "local_file": "Albert_Einstein.jpg",
+    "local_path": "images/Albert_Einstein.jpg",
+    "alt": "Albert Einstein",
+    "credit": "Wikimedia Commons / Ferdinand Schmutzer",
+    "dates_used": [
+      "1926-11-24"
+    ]
   }
 }
