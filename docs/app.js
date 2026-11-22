@@ -2,7 +2,7 @@
     // ═══════════════════════════════════════════════════════
     // DATA (loaded from external JSON files)
     // ═══════════════════════════════════════════════════════
-    const CACHE_VERSION = 71;
+    const CACHE_VERSION = 72;
     let EDITIONS = {};
     let CHRONIK = [];
     let SPECIALS_INDEX = [];

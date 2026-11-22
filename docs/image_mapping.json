@@ -5175,5 +5175,77 @@
     "dates_used": [
       "1926-11-24"
     ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Artur_Mahraun%2C_1928.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Artur_Mahraun%2C_1928.JPG?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Artur_Mahraun.jpg",
+    "local_path": "images/Artur_Mahraun.jpg",
+    "alt": "Artur Mahraun"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Bundesarchiv_B_145_Bild-P049294%2C_Berlin%2C_Akademie_der_K%C3%BCnste.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Bundesarchiv_B_145_Bild-P049294%2C_Berlin%2C_Akademie_der_K%C3%BCnste.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Preußische_Akademie_der_Künste.jpg",
+    "local_path": "images/Preußische_Akademie_der_Künste.jpg",
+    "alt": "Preußische Akademie der Künste"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Eastern_US_tornado_outbreak_Dec_23_2015_1415_UTC.jpg/960px-Eastern_US_tornado_outbreak_Dec_23_2015_1415_UTC.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Tornado-Outbreak_vom_23.25._Dezember_2015.jpg",
+    "local_path": "images/Tornado-Outbreak_vom_23.25._Dezember_2015.jpg",
+    "alt": "Tornado-Outbreak vom 23.–25. Dezember 2015"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Ndok_Gjeloshi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Ndok_Gjeloshi.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Ndok_Gjeloshi.jpg",
+    "local_path": "images/Ndok_Gjeloshi.jpg",
+    "alt": "Ndok Gjeloshi"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Il_cratere_del_Vulcano_-_panoramio.jpg/960px-Il_cratere_del_Vulcano_-_panoramio.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Vesuv.jpg",
+    "local_path": "images/Vesuv.jpg",
+    "alt": "Vesuv"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Albert_Ritchie%2C_photo_portrait_head_and_shoulders.jpg/960px-Albert_Ritchie%2C_photo_portrait_head_and_shoulders.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Albert_Ritchie.jpg",
+    "local_path": "images/Albert_Ritchie.jpg",
+    "alt": "Albert Ritchie"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a6/Fotothek_df_pk_0000190_018_Portr%C3%A4t_des_Vorsitzenden_der_LDP_Dr._Wilhelm_K%C3%BClz.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Fotothek_df_pk_0000190_018_Portr%C3%A4t_des_Vorsitzenden_der_LDP_Dr._Wilhelm_K%C3%BClz.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Wilhelm_Külz.jpg",
+    "local_path": "images/Wilhelm_Külz.jpg",
+    "alt": "Wilhelm Külz"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Portrait_of_%C3%89mile_Francqui.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Portrait_of_%C3%89mile_Francqui.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Émile_Francqui.jpg",
+    "local_path": "images/Émile_Francqui.jpg",
+    "alt": "Émile Francqui"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/FSSkladkowski_%28HistoriaPolski_str.247%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-FSSkladkowski_%28HistoriaPolski_str.247%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Felicjan_Sławoj_Składkowski.jpg",
+    "local_path": "images/Felicjan_Sławoj_Składkowski.jpg",
+    "alt": "Felicjan Sławoj Składkowski"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/5/57/Bundesarchiv_Bild_102-01053A%2C_Paul_L%C3%B6be.jpg": {
+    "local_file": "Paul_Löbe.jpg",
+    "local_path": "images/Paul_Löbe.jpg",
+    "alt": "Paul Löbe",
+    "credit": "Bundesarchiv / Wikimedia Commons",
+    "dates_used": [
+      "1926-11-29"
+    ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/4/4a/Henry_B%C3%A9renger-1925.jpg": {
+    "local_file": "Henry_Bérenger.jpg",
+    "local_path": "images/Henry_Bérenger.jpg",
+    "alt": "Henry Bérenger",
+    "credit": "Wikimedia Commons",
+    "dates_used": [
+      "1926-11-29"
+    ]
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/8/8e/King_Zog.jpg": {
+    "local_file": "Ahmet_Zogu.jpg",
+    "local_path": "images/Ahmet_Zogu.jpg",
+    "alt": "Ahmet Zogu",
+    "credit": "Library of Congress / Wikimedia Commons",
+    "dates_used": [
+      "1926-11-28"
+    ]
   }
 }

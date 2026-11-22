@@ -1,0 +1,387 @@
+[
+  {
+    "index": 1,
+    "headline": "Spektakulärer Ausbruch: Der Vesuv speit Feuer und Lava",
+    "subheadline": "Neuer Vulkankegel schleudert glühende Massen in die Höhe — Panik in den umliegenden Dörfern — Direktor des Observatoriums beruhigt",
+    "dateline": "Neapel, 28. November.",
+    "type": "Artikel",
+    "category": "Vermischtes",
+    "actual_words": 326,
+    "body_html": "<p>Der <a href=\"https://de.wikipedia.org/wiki/Vesuv\" target=\"_blank\" rel=\"noopener\">Vesuv</a> ist erneut erwacht und bietet ein furchterregendes wie faszinierendes Schauspiel.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup> Wie die <em>Washington Post</em> aus Süditalien meldet, ergießt sich ein fast zwei Meter tiefer und sechs Meter breiter Lavastrom aus dem riesigen Schlund des Kraters.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup> Der feuerspeiende Berg hat seine heftige Tätigkeit wieder aufgenommen. Dadurch hat sich eine gewaltige Säule aus dampfender, geschmolzener Flüssigkeit gebildet, die eine Ausdehnung von über 1500 Metern erreicht.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup> Die überschäumende Masse legt ihren Weg hangabwärts mit ungewöhnlicher Geschwindigkeit zurück und vernichtet dabei jegliche Vegetation.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup></p>\n<p>Gleichzeitig hat sich ein neuer Eruptionskegel mit einem Durchmesser von etwa sechzig Metern gebildet.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup> Aus diesem Zentrum werden riesige Mengen an glühendem Gestein sowie Schauer von schweren, flammenden Schlacken bis zu sechzig Meter hoch in den Himmel geschleudert.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup> Ein tiefes, unheilvolles Grollen, das meilenweit zu hören ist, wird immer wieder von heftigen Explosionen im Inneren des Vulkans unterbrochen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup>  Ein gigantischer, von glühenden Funken durchsetzter Rauchpilz zeigt den Beobachtern ein grandioses, wenn auch bedrohliches Bild. Ein solches Schauspiel wurde in den vergangenen Jahren am Vesuv nur selten beobachtet.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup></p>\n<p>Die Naturgewalt wird von einem weiten, rollenden Donner begleitet, wie die <em>Badische Presse</em> berichtet.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Badische Presse\">[2]</a></sup> In den Dörfern, die den Vulkan säumen, herrscht Panik, da die zitternde Bevölkerung befürchtet, dass dies lediglich der Anfang eines noch gewaltigeren Ausbruchs sein könnte.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Badische Presse\">[2]</a></sup> Die Bewohner der höher gelegenen Bergstädte halten eine schlaflose Wache.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup> Unter den Einheimischen wird die zerstörerische Kraft des Vulkans fast religiös als „der Berg“ verehrt und zugleich wie eine strafende Gottheit gefürchtet.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup></p>\n<p>Der Leiter des königlichen Observatoriums, Professor Malladra, verbrachte den größten Teil der vergangenen Nacht und des heutigen Tages damit, das vulkanische Phänomen wissenschaftlich zu untersuchen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup> Er versicherte der verängstigten Öffentlichkeit, dass vorerst keine unmittelbare Gefahr besteht.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup> Die austretende Lava bewege sich mit einer Geschwindigkeit, die ihr rasches Erstarren noch am Hang wahrscheinlich mache.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup> Nach den Ausführungen des Gelehrten sind die heftigen Explosionen auf große Gasmengen im Erdinneren zurückzuführen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup> Dennoch bleibt die Lage in Süditalien angespannt, während sich der glutrote Strom unerbittlich seinen Weg durch das Gestein bahnt.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Washington Post\">[1]</a></sup></p>",
+    "images": [
+      {
+        "url": "images/Vesuv.jpg",
+        "credit": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Il_cratere_del_Vulcano_-_panoramio.jpg",
+        "alt_text": "Vesuv",
+        "caption": "Vesuv, Vulkan bei Neapel, Italien"
+      }
+    ],
+    "wikipedia_links": [
+      {
+        "term": "Vesuv",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Vesuv",
+        "link_target": "Vesuv"
+      }
+    ],
+    "primary_sources": [
+      {
+        "newspaper": "Washington Post",
+        "display_name": "The Washington Post",
+        "date": "1926-11-28",
+        "url": "https://archive.org/search?query=title%3A%22Washington+Post%22+AND+date%3A1926-11-28",
+        "archive": "Internet Archive",
+        "pages_cited": "diverse",
+        "license": "Public Domain"
+      },
+      {
+        "newspaper": "Badische Presse",
+        "display_name": "Badische Presse",
+        "date": "1926-11-28",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/JEUJSNKH6LPCOADHNPFJRANQIOWKBYV7",
+        "archive": "Deutsche Digitale Bibliothek",
+        "pages_cited": "S. 2",
+        "license": "Gemeinfrei (Originalwerk) / Nutzungsbedingungen DDB"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 1,
+        "qid": "Q1",
+        "newspaper": "Washington Post",
+        "display_name": "The Washington Post",
+        "url": "https://archive.org/search?query=title%3A%22Washington+Post%22+AND+date%3A1926-11-28",
+        "archive": "Internet Archive",
+        "date": "1926-11-28"
+      },
+      {
+        "id": 2,
+        "qid": "Q2",
+        "newspaper": "Badische Presse",
+        "display_name": "Badische Presse",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/JEUJSNKH6LPCOADHNPFJRANQIOWKBYV7",
+        "archive": "Deutsche Digitale Bibliothek",
+        "date": "1926-11-28"
+      }
+    ],
+    "editorial_note": "Der Ausbruch des Vesuv im November 1926 reiht sich in eine Phase erhöhter vulkanischer Aktivität in den 1920er Jahren ein, richtete jedoch keine katastrophalen Zerstörungen an. Der Vulkan blieb in den folgenden Jahrzehnten aktiv. Seine letzte große und weitaus verheerendere Eruption ereignete sich im Jahr 1944 während des Zweiten Weltkriegs, bei der mehrere Dörfer zerstört wurden. Seitdem befindet sich der Vesuv in einer Ruhephase.",
+    "score": 50.0
+  },
+  {
+    "index": 2,
+    "headline": "Kämpfe in Nordalbanien: Skutari im Mittelpunkt der Aufstandsbewegung",
+    "subheadline": "Widersprüchliche Meldungen über den Fall der Stadt — Italien und Jugoslawien verständigen sich auf Nichteinmischung — Loyalitätskundgebungen für Achmet Zogu",
+    "dateline": "Tirana, 28. November.",
+    "type": "Artikel",
+    "category": "International",
+    "actual_words": 306,
+    "body_html": "<p>Die militärische und politische Lage in Albanien bleibt infolge der jüngsten Aufstandsbewegung im Norden des Landes äußerst unübersichtlich.  Wie die <em>Deutsche Allgemeine Zeitung</em> meldet, widersprechen sich insbesondere die italienischen und serbischen Berichte über das Schicksal der Stadt Skutari auf das Schärfste.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Nach einer von der Zeitung zitierten Meldung, die von Reisenden aus Albanien berichtet wird, die in Brindisi eingetroffen sind, hat die bewaffnete Rebellion in Nordalbanien inzwischen auch auf andere Gebiete übergegriffen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Gerüchten zufolge soll Skutari in der vergangenen Nacht nach hartem Kampf in die Hände der Aufständischen gefallen sein.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Demgegenüber stehen offizielle Nachrichten aus Belgrad, wonach die Rebellen sich vielmehr zurückgezogen hätten.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup></p>\n<p>Erschwerend für die Zentralregierung kommt hinzu, dass anscheinend ein Teil der Militärgarnison in Tirana mit den Aufrührern gemeinsame Sache machen soll.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Um der kritischen Lage Herr zu werden, hat die Regierung laut denselben Berichten rasch reagiert und etwa 6000 Mohammedaner gegen einen hohen Tageslohn angeworben, um sie eilig in das Heer einzustellen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup></p>\n<p>Trotz der militärischen Bedrohung zeichnet sich im Lande eine deutliche politische Gegenbewegung ab. Dem Pariser <em>Temps</em> zufolge fand in Tirana eine große öffentliche Versammlung statt, an der auch zahlreiche Senatoren und Abgeordnete teilnahmen.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Le Temps\">[2]</a></sup> Die Menge verurteilte die Aufständischen scharf und bereitete dem Präsidenten Achmet Zogu (Ahmet Zogu) begeisterte Ovationen.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Le Temps\">[2]</a></sup> Eine ähnliche Demonstration der Loyalität ereignete sich in Kortscha, wo die Manifestanten die Regierung nachdrücklich aufforderten, die bewaffnete Rebellion niederzuschlagen.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Le Temps\">[2]</a></sup></p>\n<p>International ist man derweil bemüht, den Konflikt lokal zu begrenzen. Die Nachrichtenagentur Avala meldet, dass zwischen den Kabinetten in Rom und Belgrad ein rascher Meinungsaustausch stattgefunden hat.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Le Temps\">[2]</a></sup> Als Ergebnis dieser diplomatischen Konsultationen, so berichtet der <em>Temps</em> weiter, sei eine völlige Übereinstimmung zwischen Italien und Jugoslawien erzielt worden.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Le Temps\">[2]</a></sup> Beide regionalen Mächte sind entschlossen, die jüngsten unruhigen Ereignisse als rein innere Angelegenheit Albaniens zu betrachten.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Le Temps\">[2]</a></sup> Sie versichern, den Handlungsspielraum der albanischen Regierung bei der Wiederherstellung der staatlichen Ordnung nicht durch äußere Einmischung zu beeinträchtigen.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Le Temps\">[2]</a></sup></p>",
+    "images": [
+      {
+        "url": "images/Ahmet_Zogu.jpg",
+        "credit": "Library of Congress / Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:King_Zog.jpg",
+        "alt_text": "Ahmet Zogu",
+        "caption": "Ahmet Zogu, Präsident und späterer König von Albanien"
+      }
+    ],
+    "wikipedia_links": [],
+    "primary_sources": [
+      {
+        "newspaper": "Le Temps",
+        "display_name": "Le Temps",
+        "date": "1926-11-28",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "pages_cited": "S. 1",
+        "license": "Public Domain"
+      },
+      {
+        "newspaper": "Deutsche Allgemeine Zeitung",
+        "display_name": "Deutsche Allgemeine Zeitung",
+        "date": "1926-11-28",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/XNDNKJL655GCJMXAKCZGUV6YA4QNVXY5",
+        "archive": "Deutsche Digitale Bibliothek",
+        "pages_cited": "S. 1",
+        "license": "Gemeinfrei (Originalwerk) / Nutzungsbedingungen DDB"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 1,
+        "qid": "Q2",
+        "newspaper": "Deutsche Allgemeine Zeitung",
+        "display_name": "Deutsche Allgemeine Zeitung",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/XNDNKJL655GCJMXAKCZGUV6YA4QNVXY5",
+        "archive": "Deutsche Digitale Bibliothek",
+        "date": "1926-11-28"
+      },
+      {
+        "id": 2,
+        "qid": "Q1",
+        "newspaper": "Le Temps",
+        "display_name": "Le Temps",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "date": "1926-11-28"
+      }
+    ],
+    "editorial_note": "Der Aufstand in Nordalbanien im November 1926 wurde maßgeblich von katholischen Stämmen (insbesondere den Dukagjini) getragen, die sich gegen die zunehmende Zentralisierung unter Präsident Ahmet Zogu wehrten. Zogu gelang es, die Rebellion rasch und gewaltsam niederzuschlagen, was seine Machtbasis im Land weiter festigte. Die deklarierte Nichteinmischung Italiens war nur von kurzer Dauer; bereits 1927 schloss Italien mit Albanien den Zweiten Tirana-Pakt, der das Land faktisch in ein italienisches Protektorat verwandelte, bis es 1939 schließlich vollständig annektiert wurde.",
+    "score": 30.0
+  },
+  {
+    "index": 3,
+    "headline": "Industrie in Not: Krupp beantragt Staatskredit",
+    "subheadline": "20 Millionen Mark gefordert — Drohende Entlassung von 15.000 Arbeitern in Essen — Umstrukturierung der Gussstahlfabrik unumgänglich",
+    "dateline": "Essen, 28. November.",
+    "type": "Artikel",
+    "category": "Wirtschaft",
+    "actual_words": 430,
+    "body_html": "<p>Das Essener Industrieunternehmen Krupp hat bei der Reichsregierung einen Kredit in Höhe von 20 Millionen Mark beantragt.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Wie die <em>Kölnische Zeitung</em> meldet, sollen mit diesen Mitteln neue Anlagen, darunter Koks- und Hochöfen sowie Hafenbecken, finanziert werden.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Sollte die Errichtung dieser Werke scheitern, droht die allmähliche Entlassung von etwa 15.000 weiteren Arbeitern.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Für die ohnehin stark unter der Erwerbslosigkeit leidende Stadt Essen wäre dies ein schwerer Schlag.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup></p>\n<p>Die wirtschaftliche Lage des Konzerns ist gegenwärtig nicht grundsätzlich ungünstig.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Im Werk Rheinhausen herrscht zwar Hochbetrieb, jedoch lassen sich dessen Erträge auf Dauer nicht verwenden, um die unrentable Gussstahlfabrik in Essen künstlich am Leben zu erhalten.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Eine grundlegende Umstrukturierung der Essener Fabrik ist unumgänglich.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Dies soll durch die Aufgabe bestimmter nicht mehr benötigter Abteilungen erfolgen. Die verbleibenden Arbeitskräfte sollen in ein modernes Stahl- und Walzprogramm im Kanalgelände übernommen werden, das dem Vorbild von Rheinhausen entspricht.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup></p>\n<p>In politischen Kreisen wird dem Antrag ein Erfolg — wenn auch möglicherweise nicht in vollem Umfang — in Aussicht gestellt.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Es wird jedoch betont, dass dieser Vorstoß Krupps einer der letzten Kreditanträge seiner Art sein soll, die im <a href=\"https://de.wikipedia.org/wiki/Reichstag_(Weimarer_Republik)\" target=\"_blank\" rel=\"noopener\">Reichstag</a> und in dessen Ausschüssen verhandelt werden.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Man will mit derartigen Hilfen endlich Schluss machen, denn die Wirtschaft müsse künftig wieder auf eigenen Füßen stehen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup></p>\n<p>Zur Rechtfertigung des Gesuchs kann das Unternehmen auf erhebliche unverschuldete Verluste in der jüngeren Vergangenheit verweisen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Bereits vor dem Weltkrieg hatte Krupp geplant, die besagten Anlagen in Borbeck am Kanal zu errichten.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Die damalige Heeresleitung drängte die Firma jedoch mehrfach von diesen privatwirtschaftlichen Plänen ab und veranlasste stattdessen den Ausbau der Kriegsrüstungsanlagen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Nach dem militärischen Zusammenbruch stoppten die neuen Machthaber plötzlich sämtliche Aufträge und Zahlungen, sodass das Werk vor dem Nichts stand.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Während der Ruhrbesetzung zerstörten die Franzosen später Werte, die auf 100 Millionen Mark geschätzt wurden.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Als Entschädigung erhielt das Unternehmen während der Inflationszeit lediglich 36.000 Mark in Goldwert.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Zwar handelte es sich bei den vernichteten Gütern zum Teil um Kriegsarmaturen, die kaum noch von Wert waren, dennoch bleibt ein erheblicher Substanzverlust bestehen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Hinzu kamen Verluste aus dem Abwehrkampf, der Verlust neu gewonnener Privatkundschaft, die Unruhen während der Tage der Roten Armee im Ruhrgebiet sowie die beibehaltenen vielfältigen sozialen Aufwendungen, die der Tradition des Familienunternehmens entspringen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Diese Gründe werden bei der Entscheidung über den Kreditantrag sicherlich ihr Gewicht nicht verfehlen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup></p>\n<p>Trotz dieser Argumente stößt das Verhalten der Konzernleitung auf Kritik.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Die <em>Kölnische Zeitung</em> bezeichnet es als bedauerlich und unverständlich, dass sich die Firma gegenüber der Presse so stark zurückgehalten hat.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Angesichts der zu erwartenden Angriffe und der öffentlichen Belange rund um die Erwerbslosenfürsorge lassen sich solche staatlichen Hilfsmaßnahmen nicht ohne Stellungnahme vor der Öffentlichkeit regeln.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup></p>",
+    "images": [
+      {
+        "url": "images/Krupp_Gussstahlfabrik_Essen_1920.jpg",
+        "credit": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wappen_Deutsches_Reich_(Weimarer_Republik).svg",
+        "alt_text": "Reichstag (Weimar Republic)",
+        "caption": "Krupp’sche Gussstahlfabriken in Essen, um 1920"
+      }
+    ],
+    "wikipedia_links": [
+      {
+        "term": "Reichstag",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Reichstag_(Weimarer_Republik)",
+        "link_target": "Reichstag (Weimarer Republik)"
+      }
+    ],
+    "primary_sources": [
+      {
+        "newspaper": "Kölnische Zeitung",
+        "display_name": "Kölnische Zeitung",
+        "date": "1926-11-28",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/4DCONXDNEML6BMYN3V4BD4C2O37O3E6E",
+        "archive": "Deutsche Digitale Bibliothek",
+        "pages_cited": "S. 1",
+        "license": "Gemeinfrei (Originalwerk) / Nutzungsbedingungen DDB"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 1,
+        "qid": "Q1",
+        "newspaper": "Kölnische Zeitung",
+        "display_name": "Kölnische Zeitung",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/4DCONXDNEML6BMYN3V4BD4C2O37O3E6E",
+        "archive": "Deutsche Digitale Bibliothek",
+        "date": "1926-11-28"
+      }
+    ],
+    "editorial_note": "Die finanzielle Krise der Friedrich Krupp AG Mitte der 1920er Jahre war eine direkte Folge der Umstellung von der Rüstungsproduktion auf Friedensgüter. Mit staatlicher Hilfe gelang es dem Konzern, die schwierige Phase der Weimarer Republik zu überstehen, bevor er ab 1933 erneut zum wichtigen Akteur der deutschen Rüstungsindustrie aufstieg.",
+    "score": 120.0
+  },
+  {
+    "index": 4,
+    "headline": "Norwegen lockert das Alkoholverbot",
+    "subheadline": "Nüchternheitskommission legt Kompromissvorschlag vor — Kaufkarten für Spirituosen geplant — Kein „Weihnachtsschnaps“ in diesem Jahr",
+    "dateline": "Oslo, 28. November.",
+    "type": "Artikel",
+    "category": "Innenpolitik",
+    "actual_words": 268,
+    "body_html": "<p>Nachdem das norwegische Volk sich kürzlich in einer Abstimmung gegen die Beibehaltung des Alkoholverbots ausgesprochen hat, weisen die parlamentarischen Beschlüsse in Oslo nun den Weg in eine neue gesetzliche Ordnung. Wie der <em>Vorwärts</em> meldet, hat die eigens eingesetzte „Nüchternheitskommission“ des Storthing ihre Arbeiten beendet und der Regierung konkrete Einschränkungsvorschläge für die künftige Handhabung vorgelegt.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Vorwärts\">[1]</a></sup></p>\n<p>Demnach soll der Verkauf von Spirituosen nicht völlig schrankenlos erfolgen; er wird vielmehr staatlich streng reglementiert. Im Mittelpunkt der Empfehlungen steht die Ausgabe sogenannter „Kaufkarten“. Ohne deren Vorlage darf in Zukunft kein Alkohol abgegeben werden.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Hamburger Echo\">[2]</a></sup><sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Vorwärts\">[1]</a></sup> Personen, die den Behörden als Alkoholiker bekannt sind, können diese Karten jederzeit entzogen werden.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Vorwärts\">[1]</a></sup> Hinsichtlich der Altersgrenze herrscht noch Uneinigkeit. Nach Angaben des <em>Hamburger Echo</em> schlägt die Mehrheit des Ausschusses vor, den Erwerb erst an Personen über 21 Jahre zu gestatten. Eine Minderheit plädiert für eine Herabsetzung auf das 18. Lebensjahr.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Hamburger Echo\">[2]</a></sup><sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Vorwärts\">[1]</a></sup></p>\n<p>Die unerbittlichen Abstinenzler im Ausschuss bemühen sich unterdessen, den bevorstehenden Wegfall des Verbots durch lokale Hürden abzufedern. Ihr Vertreter fordert, den Alkoholverkauf ausschließlich in jenen Städten zu gestatten, in denen dieser bereits im Jahre 1916 erlaubt war.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Vorwärts\">[1]</a></sup> Außerdem verlangt er eine drastische Beschränkung der Ausschankzeiten in den Gastwirtschaften.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Vorwärts\">[1]</a></sup></p>\n<p>Eine Hoffnung der norwegischen Bevölkerung hat sich allerdings bereits zerschlagen: Die Aussicht auf einen legalen „Weihnachtsschnaps“ zum bevorstehenden Fest ist endgültig gescheitert.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Hamburger Echo\">[2]</a></sup><sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Vorwärts\">[1]</a></sup> Die Regierung hat unmissverständlich erklärt, dass sie ohne ausdrückliche Genehmigung des Parlaments keine Ausnahmen von dem formell noch immer bestehenden Gesetz gewähren darf.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Hamburger Echo\">[2]</a></sup> Da der Storthing erst am 1. Januar 1927 wieder zusammentritt, sind der Exekutive die Hände gebunden.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Hamburger Echo\">[2]</a></sup><sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Vorwärts\">[1]</a></sup> Die formelle Aufhebung des landesweiten Verbots wird den übereinstimmenden Berichten zufolge voraussichtlich zum 1. April des kommenden Jahres erfolgen.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Hamburger Echo\">[2]</a></sup><sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Vorwärts\">[1]</a></sup></p>",
+    "images": [],
+    "wikipedia_links": [],
+    "primary_sources": [
+      {
+        "newspaper": "Hamburger Echo",
+        "display_name": "Hamburger Echo",
+        "date": "1926-11-28",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/K7PHRGDULNZ3HECKNJUHZ2K5JOO63YQA",
+        "archive": "Deutsche Digitale Bibliothek",
+        "pages_cited": "S. 1",
+        "license": "Gemeinfrei (Originalwerk) / Nutzungsbedingungen DDB"
+      },
+      {
+        "newspaper": "Vorwärts",
+        "display_name": "Vorwärts",
+        "date": "1926-11-28",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/WLUQDVM2ARI7MHLY2SHYOXEKUYBWZ4J4",
+        "archive": "Deutsche Digitale Bibliothek",
+        "pages_cited": "S. 1, S. 3",
+        "license": "Gemeinfrei (Originalwerk) / Nutzungsbedingungen DDB"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 1,
+        "qid": "Q2",
+        "newspaper": "Vorwärts",
+        "display_name": "Vorwärts",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/WLUQDVM2ARI7MHLY2SHYOXEKUYBWZ4J4",
+        "archive": "Deutsche Digitale Bibliothek",
+        "date": "1926-11-28"
+      },
+      {
+        "id": 2,
+        "qid": "Q1",
+        "newspaper": "Hamburger Echo",
+        "display_name": "Hamburger Echo",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/K7PHRGDULNZ3HECKNJUHZ2K5JOO63YQA",
+        "archive": "Deutsche Digitale Bibliothek",
+        "date": "1926-11-28"
+      }
+    ],
+    "editorial_note": "Das norwegische Alkoholverbot (Brennevinsforbudet) wurde während des Ersten Weltkriegs eingeführt und hielt sich bis 1927. Nach einer Volksabstimmung im Oktober 1926, bei der eine deutliche Mehrheit für die Abschaffung stimmte, wurde das Verbot im Frühjahr 1927 formell aufgehoben. An seine Stelle trat ein striktes staatliches Monopolwesen (Vinmonopolet), das den Verkauf von Spirituosen bis heute in Norwegen kontrolliert.",
+    "score": 70.0
+  },
+  {
+    "index": 5,
+    "headline": "Die belgische Währungsreform: Der Belga als neue Recheneinheit",
+    "subheadline": "Stabilisierung bei 174,30 Francs für das Pfund Sterling — Industrie fürchtet steigende Lohnkosten",
+    "dateline": "Paris, 28. November.",
+    "type": "Artikel",
+    "category": "Wirtschaft",
+    "actual_words": 289,
+    "body_html": "<p>Der Pariser <em>Figaro</em> widmet der jüngsten belgischen Währungsreform und der Einführung des sogenannten Belga eine eingehende Betrachtung.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Demnach ist der Belga theoretisch als ein Goldgewicht von 0,209211 Gramm definiert und muss zu mindestens vierzig Prozent durch Gold gedeckt sein.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Die Reform fixiert den Wechselkurs auf 174,30 alte Francs für ein englisches <a href=\"https://de.wikipedia.org/wiki/Pfund_Sterling\" target=\"_blank\" rel=\"noopener\">Pfund</a>, was in belgischen Industriekreisen keineswegs auf ungeteilte Begeisterung stößt.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Viele Wirtschaftsführer hatten die hartnäckige Hoffnung auf eine teilweise Aufwertung des Franc noch nicht aufgegeben und empfinden den Stabilisierungskurs als zu hoch angesetzt.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup></p>\n<p>Die Industriellen befürchten vor allem eine spürbare Erhöhung der Arbeitskosten, da mit der Währungsumstellung Gehälter auf Goldbasis eingeführt werden sollen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Bislang profitierte die belgische Ausfuhr von einem Lohnniveau, das deutlich unter dem des Auslands lag; so verdient ein kaufmännischer Angestellter derzeit lediglich zwischen 400 und 600 Francs im Monat.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Aus Sorge vor wachsender Arbeitslosigkeit wird das Gesetz über den Achtstundentag streng gehandhabt. Einige Fabriken in der Region Gent lassen ihre Belegschaft sogar nur noch sechs Stunden arbeiten.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup></p>\n<p>Allerdings stellt der Belga laut dem <em>Figaro</em> in vielerlei Hinsicht lediglich die Legalisierung eines bereits bestehenden Zustands dar.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Schon vor der Stabilisierungsmaßnahme des Ministers <a href=\"https://en.wikipedia.org/wiki/Émile_Francqui\" target=\"_blank\" rel=\"noopener\">Francqui</a> war die Goldrechnung in weiten Teilen der Wirtschaft, etwa in der Metallurgie, der chemischen Industrie und der Kupferverarbeitung sowie im Außenhandel, gängige Praxis.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Lediglich die Glasindustrie konnte die Goldpreise bei ihren Abnehmern nicht durchsetzen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Im Binnenmarkt hat die Goldrechnung bereits den Großhandel erfasst, während sich der Einzelhandel dieser Entwicklung noch entzieht.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup></p>\n<p>Vorerst wird der Belga nicht als physisches Zahlungsmittel zirkulieren; der alte Franc behält seinen Zwangskurs bei.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Dennoch wird in amtlichen Kreisen eine baldige tatsächliche Ausgabe der neuen Währung nicht ausgeschlossen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Die wirtschaftlichen Opfer, die zur Aufrechterhaltung des neuen Kurses erbracht werden müssen, dürften jedoch unweigerlich mit einer erheblichen Verknappung der Kredite einhergehen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup></p>",
+    "images": [
+      {
+        "url": "images/Émile_Francqui.jpg",
+        "credit": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Émile_Francqui.jpg",
+        "alt_text": "Émile Francqui",
+        "caption": "Émile Francqui"
+      }
+    ],
+    "wikipedia_links": [
+      {
+        "term": "Pfund",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Pfund_Sterling",
+        "link_target": "Pfund Sterling"
+      },
+      {
+        "term": "Francqui",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Émile_Francqui",
+        "link_target": "Émile Francqui"
+      }
+    ],
+    "primary_sources": [
+      {
+        "newspaper": "Le Figaro",
+        "display_name": "Le Figaro",
+        "date": "1926-11-28",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "pages_cited": "S. 1, S. 2",
+        "license": "Public Domain"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 1,
+        "qid": "Q1",
+        "newspaper": "Le Figaro",
+        "display_name": "Le Figaro",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "date": "1926-11-28"
+      }
+    ],
+    "editorial_note": "Der Belga wurde 1926 eingeführt, um die belgische Währung nach der massiven Nachkriegsinflation zu stabilisieren und das Land auf den internationalen Devisenmärkten vom volatilen französischen Franc abzukoppeln. Ein Belga entsprach fünf belgischen Francs. Dieses parallele Währungssystem aus Franc für den Binnenmarkt und Belga für den Außenhandel blieb bis 1946 bestehen, als der Belga offiziell wieder abgeschafft wurde.",
+    "score": 60.0
+  },
+  {
+    "index": 6,
+    "headline": "Wissenschaftssensation: Zwergstamm in Neuguinea entdeckt",
+    "subheadline": "Bericht einer holländisch-amerikanischen Expedition — Isolierte Kultur im Urwald — Friedfertige Begegnung am Rouffaerstrom",
+    "dateline": "Haag, 28. November.",
+    "type": "Artikel",
+    "category": "Wissenschaft & Technik",
+    "actual_words": 297,
+    "body_html": "<p>Eine holländisch-amerikanische Forschungsexpedition hat im tiefsten Inneren Neuguineas eine bemerkenswerte ethnologische Entdeckung gemacht. Wie die <em>Kölnische Zeitung</em> unter Berufung auf das in Niederländisch-Indien erscheinende <em>Soerabajaasch Handelsblad</em> berichtet, stießen die Wissenschaftler inmitten unzugänglicher Urwälder auf einen großen, bislang unbekannten Zwergstamm.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Dieser lebt streng abgesondert von den übrigen wilden Papuastämmen der Insel und führt ein eigenständiges Dasein.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup></p>\n<p>Professor Matthew Stirling, ein Ethnologe aus Washington und Mitglied der Expedition, schildert die erste Begegnung mit den Ureinwohnern als überaus friedfertig.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Die Gruppe bemerkte am vierten Tag nach dem Aufbruch aus dem Hauptlager erste Verstecke.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Ihr Weg führte sie an den Rouffaerstrom, der dort einen engen Bergpass mit steilen Felsen durchschneidet. Die Forscher fanden eine in großer Höhe gespannte Rotangbrücke.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Am darauffolgenden Nachmittag erreichte die Kolonne unter Leitung des holländischen Expeditionsführers Leroux ein hochgelegenes, scheinbar verlassenes Dorf, in dem Stille herrschte.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup></p>\n<p>Die Ankunft der Fremden löste bei den Bewohnern keine Panik aus. Zunächst trat lediglich ein kleines Mädchen entgegen, das keine Furcht zeigte und die Forscher nach dem Erhalt einiger Korallen zu einem Haus führte, in dem eine alte Frau war.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Kurz darauf versammelte sich eine größere Gruppe von Angehörigen des Zwergvolkes beiderlei Geschlechts, die den Eindringlingen laut den Berichten Stirlings mit Neugierde und Wohlwollen begegneten.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Ihr Verhalten bildete einen auffallenden Gegensatz zur Aggressivität mancher wild lebender Papua.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Die Mitglieder des Zwergstamms, die nur leise flüsternd miteinander sprachen, machten auf die Wissenschaftler einen unbefangenen und intelligenten Eindruck.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Sie überreichten den Forschern und ihren indonesischen Trägern Gastgeschenke wie Pfeile, Bogen, Betelnüsse sowie Rotangarmbänder.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup></p>\n<p>Auch in zivilisatorischer Hinsicht unterscheidet sich das neuentdeckte Volk deutlich von den Nachbarstämmen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Die Ureinwohner betreiben gezielt Ackerbau, indem sie Tabak, Süßkartoffeln und Bananen pflanzen, und widmen sich außerdem der Schweinezucht.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup> Der freundliche Empfang gipfelte in der Überreichung eines Schweins, das auf eine eigentümliche Weise vor einem Zuschauerkreis geschlachtet wurde.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Kölnische Zeitung\">[1]</a></sup></p>",
+    "images": [],
+    "wikipedia_links": [],
+    "primary_sources": [
+      {
+        "newspaper": "Kölnische Zeitung",
+        "display_name": "Kölnische Zeitung",
+        "date": "1926-11-28",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/4DCONXDNEML6BMYN3V4BD4C2O37O3E6E",
+        "archive": "Deutsche Digitale Bibliothek",
+        "pages_cited": "S. 2",
+        "license": "Gemeinfrei (Originalwerk) / Nutzungsbedingungen DDB"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 1,
+        "qid": "Q1",
+        "newspaper": "Kölnische Zeitung",
+        "display_name": "Kölnische Zeitung",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/4DCONXDNEML6BMYN3V4BD4C2O37O3E6E",
+        "archive": "Deutsche Digitale Bibliothek",
+        "date": "1926-11-28"
+      }
+    ],
+    "editorial_note": "Der amerikanische Ethnologe Matthew Stirling (1896–1975) leitete 1926 im Auftrag der Smithsonian Institution eine umfangreiche niederländisch-amerikanische Expedition nach Neuguinea. Dabei gelang es den Forschern, mithilfe von Flugzeugen tief in das unkartierte Innere der Insel vorzudringen und Kontakt zu isolierten Volksgruppen, insbesondere den als Pygmäen bezeichneten Tapiro, aufzunehmen. Die Berichte über diese Begegnungen erregten in den 1920er Jahren weltweites Aufsehen.",
+    "score": 30.0
+  },
+  {
+    "index": 7,
+    "headline": "Wahlaussichten der deutschen Minderheit in Dänemark",
+    "subheadline": "Erste Winterwahlen seit der Ära Estrup — Gefährdet die Agrarkrise das Mandat Schmidt-Wodders?",
+    "dateline": "Kopenhagen, 28. November.",
+    "type": "Artikel",
+    "category": "International",
+    "actual_words": 258,
+    "body_html": "<p>Der dänische Wahlkampf vollzieht sich derzeit bei widrigem Novemberwetter unter einer überraschend starken Beteiligung der Wählermassen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Zum ersten Male seit den Provisoriumszeiten der konservativen Ministerien <a href=\"https://de.wikipedia.org/wiki/Jacob_Brønnum_Scavenius_Estrup\" target=\"_blank\" rel=\"noopener\">Estrups</a> erlebt das Land wieder Winterwahlen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Diese werden besonders von der ländlichen Bevölkerung als ausgesprochen unbequem empfunden.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Dennoch herrscht bei den Wählern das unbedingte Bestreben vor, zu den dringlichen Wirtschaftsfragen Stellung zu nehmen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Es geht um die grundlegende Entscheidung, ob das Schicksal Dänemarks erneut einem Kabinett der Linken oder den rechtsstehenden Parteien anvertraut werden soll.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup></p>\n<p>Für Nordschleswig wird mit einer noch stärkeren Wahlbeteiligung gerechnet als vor vier Jahren.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Dort ist infolge der akuten landwirtschaftlichen Krise parteipolitisch alles in Bewegung geraten.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Der Kandidat der Bauernlinken, der frühere Landwirtschaftsminister <a href=\"https://de.wikipedia.org/wiki/Thomas_Madsen-Mygdal\" target=\"_blank\" rel=\"noopener\">Madsen-Mygdal</a>, geht davon aus, dass bei der bevorstehenden Wahl die hergebrachten Parteirahmen gesprengt werden.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Einige politische Propheten weissagen bereits, dass der deutsche Abgeordnete Pastor <a href=\"https://de.wikipedia.org/wiki/Johannes_Schmidt-Wodder\" target=\"_blank\" rel=\"noopener\">Schmidt-Wodder</a> und mit ihm die deutsche Minderheit ihr Mandat verlieren könnten.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Grund hierfür ist die Agitation des radikalen Politikers Cornelius Petersen, die innerhalb der unzufriedenen schleswigschen Bauernschaft auf überaus fruchtbaren Boden fällt.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup></p>\n<p>Wie die <em>Deutsche Allgemeine Zeitung</em> aus Kreisen berichtet, die der dänischen Regierung nahestehen, löst diese Aussicht auf amtlicher Seite keineswegs nur Frohlocken aus.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> In Kopenhagen weiß man sehr wohl zu schätzen, dass Pastor Schmidt-Wodder ein vornehmer und kulturell hochstehender Wortführer der deutschen Minderheit ist.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Auch vom dänischen Standpunkt aus betrachtet bedeutet die Zugehörigkeit eines so besonnenen deutschen Sprechers zum Folketing eine erhebliche Erleichterung für das Regieren der nordschleswigschen Bevölkerungsteile.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup> Sollte der Agitator Petersen an die Stelle von Schmidt-Wodder treten, würde dies in der Hauptstadt mit sehr gemischten Gefühlen aufgenommen werden.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Deutsche Allgemeine Zeitung\">[1]</a></sup></p>",
+    "images": [
+      {
+        "url": "images/Johannes_Schmidt-Wodder.jpg",
+        "credit": "Wikimedia Commons",
+        "source_url": "",
+        "alt_text": "Johannes Schmidt-Wodder",
+        "caption": "Johannes Schmidt-Wodder"
+      }
+    ],
+    "wikipedia_links": [
+      {
+        "term": "Estrups",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Jacob_Brønnum_Scavenius_Estrup",
+        "link_target": "Jacob Brønnum Scavenius Estrup"
+      },
+      {
+        "term": "Madsen-Mygdal",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Thomas_Madsen-Mygdal",
+        "link_target": "Thomas Madsen-Mygdal"
+      },
+      {
+        "term": "Schmidt-Wodder",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Johannes_Schmidt-Wodder",
+        "link_target": "Johannes Schmidt-Wodder"
+      }
+    ],
+    "primary_sources": [
+      {
+        "newspaper": "Deutsche Allgemeine Zeitung",
+        "display_name": "Deutsche Allgemeine Zeitung",
+        "date": "1926-11-28",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/XNDNKJL655GCJMXAKCZGUV6YA4QNVXY5",
+        "archive": "Deutsche Digitale Bibliothek",
+        "pages_cited": "S. 1",
+        "license": "Gemeinfrei (Originalwerk) / Nutzungsbedingungen DDB"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 1,
+        "qid": "Q1",
+        "newspaper": "Deutsche Allgemeine Zeitung",
+        "display_name": "Deutsche Allgemeine Zeitung",
+        "url": "https://www.deutsche-digitale-bibliothek.de/newspaper/item/XNDNKJL655GCJMXAKCZGUV6YA4QNVXY5",
+        "archive": "Deutsche Digitale Bibliothek",
+        "date": "1926-11-28"
+      }
+    ],
+    "editorial_note": "Johannes Schmidt-Wodder blieb trotz der politischen Turbulenzen während der Agrarkrise bis 1939 als Vertreter der deutschen Minderheit Abgeordneter im dänischen Folketing. Cornelius Petersen war ein umstrittener Anführer der sogenannten Selbstverwaltungsbewegung (Selvstyrebevægelsen), konnte die etablierte Minderheitenvertretung jedoch nicht verdrängen. Dänemark wurde in der Folge von einer Venstre-geführten Regierung unter Thomas Madsen-Mygdal regiert.",
+    "score": 100.0
+  }
+]
