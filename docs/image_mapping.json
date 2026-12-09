@@ -5522,5 +5522,100 @@
     "local_file": "Agatha_Christie.jpg",
     "local_path": "images/Agatha_Christie.jpg",
     "alt": "Agatha Christie"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Deutsches_Reichsgesetzblatt_34T2_013_0099.jpg/960px-Deutsches_Reichsgesetzblatt_34T2_013_0099.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Deutsch-Polnischer_Zollkrieg.jpg",
+    "local_path": "images/Deutsch-Polnischer_Zollkrieg.jpg",
+    "alt": "Deutsch-Polnischer Zollkrieg"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/John_Logie_Baird_in_1917.jpg/960px-John_Logie_Baird_in_1917.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "John_Logie_Baird.jpg",
+    "local_path": "images/John_Logie_Baird.jpg",
+    "alt": "John Logie Baird"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Seal_of_the_United_States_Department_of_the_Treasury.svg/960px-Seal_of_the_United_States_Department_of_the_Treasury.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Finanzministerium_der_Vereinigten_Staaten.png",
+    "local_path": "images/Finanzministerium_der_Vereinigten_Staaten.png",
+    "alt": "Finanzministerium der Vereinigten Staaten"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Bundesarchiv_Bild_102-08487%2C_Berlin%2C_deutsch-litauische_Verhandlungen.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Bundesarchiv_Bild_102-08487%2C_Berlin%2C_deutsch-litauische_Verhandlungen.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Augustinas_Voldemaras.jpg",
+    "local_path": "images/Augustinas_Voldemaras.jpg",
+    "alt": "Augustinas Voldemaras"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/HEINRICH_HERTZ.JPG/960px-HEINRICH_HERTZ.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Heinrich_Hertz.jpg",
+    "local_path": "images/Heinrich_Hertz.jpg",
+    "alt": "Heinrich Hertz"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/WilliamWHastings.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-WilliamWHastings.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "William_W._Hastings.jpg",
+    "local_path": "images/William_W._Hastings.jpg",
+    "alt": "William W. Hastings"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/World_1898_empires_colonies_territory.png/960px-World_1898_empires_colonies_territory.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Kolonialismus.png",
+    "local_path": "images/Kolonialismus.png",
+    "alt": "Kolonialismus"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Portrait_of_Nicholas_Murray_Butler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Portrait_of_Nicholas_Murray_Butler.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Nicholas_Murray_Butler.jpg",
+    "local_path": "images/Nicholas_Murray_Butler.jpg",
+    "alt": "Nicholas Murray Butler"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b8/Amicucci2.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Amicucci2.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Ermanno_Amicucci.jpg",
+    "local_path": "images/Ermanno_Amicucci.jpg",
+    "alt": "Ermanno Amicucci"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/9/99/1755_Lisbon_Earthquake_Location_no_cap.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-1755_Lisbon_Earthquake_Location_no_cap.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Erdbeben_von_Lissabon_1755.jpg",
+    "local_path": "images/Erdbeben_von_Lissabon_1755.jpg",
+    "alt": "Erdbeben von Lissabon 1755"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1f/ZeppelinLZ127a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-ZeppelinLZ127a.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "LZ_127_Graf_Zeppelin.jpg",
+    "local_path": "images/LZ_127_Graf_Zeppelin.jpg",
+    "alt": "LZ 127 Graf Zeppelin"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Emperor_Friedrich_III_%283x4_cropped%29.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Emperor_Friedrich_III_%283x4_cropped%29.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Friedrich_III._(Deutsches_Reich).png",
+    "local_path": "images/Friedrich_III._(Deutsches_Reich).png",
+    "alt": "Friedrich III. (Deutsches Reich)"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7e/Kazys_Grinius.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Kazys_Grinius.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Kazys_Grinius.jpg",
+    "local_path": "images/Kazys_Grinius.jpg",
+    "alt": "Kazys Grinius"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Walther_Rathenau.jpg/960px-Walther_Rathenau.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Walther_Rathenau.jpg",
+    "local_path": "images/Walther_Rathenau.jpg",
+    "alt": "Walther Rathenau"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/2018_Seal_of_the_Folketing_of_Denmark.svg/960px-2018_Seal_of_the_Folketing_of_Denmark.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Folketing.png",
+    "local_path": "images/Folketing.png",
+    "alt": "Folketing"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors.jpg/960px-William_Orpen_-_The_Signing_of_Peace_in_the_Hall_of_Mirrors.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Friedensvertrag_von_Versailles.jpg",
+    "local_path": "images/Friedensvertrag_von_Versailles.jpg",
+    "alt": "Friedensvertrag von Versailles"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Jos%C3%A9_Calvo_Sotelo.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Jos%C3%A9_Calvo_Sotelo.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "José_Calvo_Sotelo.jpg",
+    "local_path": "images/José_Calvo_Sotelo.jpg",
+    "alt": "José Calvo Sotelo"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Evangelische_Kirche_Eberstadt_von_S%C3%BCdost_01.JPG/960px-Evangelische_Kirche_Eberstadt_von_S%C3%BCdost_01.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Evangelische_Kirche_Eberstadt.jpg",
+    "local_path": "images/Evangelische_Kirche_Eberstadt.jpg",
+    "alt": "Evangelische Kirche Eberstadt"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Owen_roberts_international_airport.JPG/960px-Owen_roberts_international_airport.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Owen_Roberts_International_Airport.jpg",
+    "local_path": "images/Owen_Roberts_International_Airport.jpg",
+    "alt": "Owen Roberts International Airport"
   }
 }
