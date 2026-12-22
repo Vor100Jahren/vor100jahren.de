@@ -1,0 +1,318 @@
+[
+  {
+    "index": 1,
+    "headline": "Britische Regierung sucht internationale Abstimmung in China-Frage",
+    "subheadline": "Londoner Memorandum regt Vertragsrevision an — Vormarsch der Kanton-Armee verkompliziert die Lage",
+    "dateline": "London, 26. Dezember.",
+    "type": "Hauptartikel",
+    "category": "Diplomatie",
+    "actual_words": 210,
+    "body_html": "<p>Das britische Auswärtige Amt hat den Wortlaut jenes Memorandums veröffentlicht, das den Mächten am 18. Dezember überreicht worden ist.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Wie der <em>Figaro</em> meldet, äußert die Londoner Regierung darin wachsende Sorge über die chinesischen Wirren.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Da die in Washington vorgesehene Zollkonferenz wegen des Fehlens einer zentralen chinesischen Regierung seit vier Jahren nicht zusammentreten konnte, schlägt das Kabinett nun einen neuen Kurs vor.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Die Unterzeichnerstaaten des Washingtoner Abkommens sollen in einer gemeinsamen Erklärung ihre Bereitschaft bekunden, die bestehenden Verträge zu revidieren, sobald in China eine verhandlungsfähige Zentralgewalt gebildet ist.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup><sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Le Temps\">[2]</a></sup> Zugleich wird empfohlen, die umstrittenen Zollzuschläge sofort freizugeben und jenen Provinzen zu überlassen, in denen sie tatsächlich erhoben werden.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Le Temps\">[2]</a></sup> London betont, dass die politische Auflösung Chinas mit dem Erstarken einer mächtigen nationalistischen Bewegung einhergehe.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Deren Streben nach Gleichberechtigung dürfe von den ausländischen Mächten nicht länger ignoriert werden.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Dem <em>Temps</em> zufolge spricht sich das Dokument ausdrücklich dafür aus, die asiatische Republik schrittweise von ausländischer Bevormundung zu befreien.<sup class=\"source-ref\"><a href=\"#fn-2\" id=\"fnref-2\" title=\"Le Temps\">[2]</a></sup></p>\n<p>Derweil gehen die militärischen Auseinandersetzungen — allen diplomatischen Vorschlägen zum Trotz — ungemindert weiter. Nach Angaben der Moskauer <em>Prawda</em> hat der Schantung-Gouverneur Tschangtsungtschang ein entschlossenes Vorgehen gegen die herandrängenden Süd-Truppen der Kanton-Regierung angekündigt.<sup class=\"source-ref\"><a href=\"#fn-3\" id=\"fnref-3\" title=\"Pravda\">[3]</a></sup> Während die Süd-Truppen weiter vorrücken, machen sich im Hinterland vermehrt bäuerliche Aufstandsbewegungen bemerkbar, bei denen laut der sowjetischen Darstellung auch russische Weißgardisten mitwirken sollen.<sup class=\"source-ref\"><a href=\"#fn-3\" id=\"fnref-3\" title=\"Pravda\">[3]</a></sup></p>",
+    "images": [
+      {
+        "url": "images/Regierung_des_Vereinigten_Königreichs.png",
+        "credit": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_United_Kingdom_(2024,_lesser_arms).svg",
+        "alt_text": "Regierung des Vereinigten Königreichs",
+        "caption": "Regierung des Vereinigten Königreichs, Exekutive des Vereinigten Königreichs"
+      }
+    ],
+    "wikipedia_links": [],
+    "primary_sources": [
+      {
+        "newspaper": "Le Figaro",
+        "display_name": "Le Figaro",
+        "date": "1926-12-26",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "pages_cited": "S. 3",
+        "license": "Public Domain"
+      },
+      {
+        "newspaper": "Le Temps",
+        "display_name": "Le Temps",
+        "date": "1926-12-26",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "pages_cited": "S. 2",
+        "license": "Public Domain"
+      },
+      {
+        "newspaper": "Pravda",
+        "display_name": "Правда (Pravda)",
+        "date": "1926-12-26",
+        "url": "https://archive.org/search?query=title%3A%22Pravda%22+AND+date%3A1926-12-26",
+        "archive": "Internet Archive",
+        "pages_cited": "diverse",
+        "license": "Public Domain"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 1,
+        "qid": "Q1",
+        "newspaper": "Le Figaro",
+        "display_name": "Le Figaro",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "date": "1926-12-26"
+      },
+      {
+        "id": 2,
+        "qid": "Q2",
+        "newspaper": "Le Temps",
+        "display_name": "Le Temps",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "date": "1926-12-26"
+      },
+      {
+        "id": 3,
+        "qid": "Q3",
+        "newspaper": "Pravda",
+        "display_name": "Правда (Pravda)",
+        "url": "https://archive.org/search?query=title%3A%22Pravda%22+AND+date%3A1926-12-26",
+        "archive": "Internet Archive",
+        "date": "1926-12-26"
+      }
+    ],
+    "editorial_note": "Das britische Memorandum vom Dezember 1926 stellte eine Neuausrichtung der britischen China-Politik dar, bei der sich London von der starren Fixierung auf die ungleichen Verträge löste. Angesichts des erfolgreichen Nordfeldzugs der Kuomintang begann Großbritannien in der Folge, direkter mit den chinesischen Nationalisten zu verhandeln. Diese diplomatische Initiative führte in den Folgejahren zu einer schrittweisen Rückgabe von Konzessionen und der formellen Anerkennung der chinesischen Zollautonomie.",
+    "score": 50.0
+  },
+  {
+    "index": 2,
+    "headline": "Zwischenfall in Mainz: Französische Soldaten angegriffen",
+    "subheadline": "Gewalttätiger Übergriff nach der Mitternachtsmesse zieht Ermittlungen der Gendarmerie nach sich",
+    "dateline": "Mainz, 26. Dezember.",
+    "type": "Artikel",
+    "category": "Militär & Sicherheit",
+    "actual_words": 177,
+    "body_html": "<p>In der <a href=\"https://de.wikipedia.org/wiki/Alliierte_Rheinlandbesetzung\" target=\"_blank\" rel=\"noopener\">Rheinlandbesatzung</a> hat sich an den Feiertagen ein „bedauerlicher Zwischenfall“ ereignet, der die gespannte Atmosphäre in der Region erneut unterstreicht.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Wie der Pariser <em>Figaro</em> meldet, kam es in der Nacht zum ersten Weihnachtsfeiertag gegen ein Uhr morgens in Mainz zu einem gewalttätigen Übergriff auf Angehörige der französischen Armee.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Der Brigadier Foi und der Kanonier Barbier hatten in der Heiligen Nacht die Mitternachtsmesse in der örtlichen Garnisonkirche besucht.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Beim Verlassen des Gotteshauses wurden die beiden Militärs der Zeitung zufolge von sieben angetrunkenen Deutschen attackiert, ohne dass von französischer Seite irgendeine Provokation vorangegangen sei.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup></p>\n<p>Auf offener Straße wurde der Brigadier Foi zu Boden gerissen und mit Schlägen traktiert.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Sein Kamerad Barbier erlitt bei dem Handgemenge leichte Verletzungen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Die Gendarmerie hat unverzüglich eine Untersuchung eingeleitet, um die Täter zu ermitteln.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Das Pariser Blatt bewertet den Vorgang überaus kritisch und vermutet hinter dem Angriff eine Bande von <a href=\"https://de.wikipedia.org/wiki/Alldeutscher_Verband\" target=\"_blank\" rel=\"noopener\">Alldeutschen</a>, die sich nach einem ausgiebigen Gelage damit brüsten wollten, die jungen französischen Soldaten feige überfallen zu haben.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Es bleibt abzuwarten, ob die raschen Ermittlungen der örtlichen Gendarmerie zu greifbaren Ergebnissen führen werden.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup></p>",
+    "images": [
+      {
+        "url": "images/Alliierte_Rheinlandbesetzung.png",
+        "credit": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Occupation_of_the_Rhineland.png",
+        "alt_text": "Alliierte Rheinlandbesetzung",
+        "caption": "Alliierte Rheinlandbesetzung, Besetzung der linksrheinischen Gebiete durch Siegermächte des Ersten Weltkriegs"
+      }
+    ],
+    "wikipedia_links": [
+      {
+        "term": "Rheinlandbesatzung",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Alliierte_Rheinlandbesetzung",
+        "link_target": "Alliierte Rheinlandbesetzung"
+      },
+      {
+        "term": "Alldeutschen",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Alldeutscher_Verband",
+        "link_target": "Alldeutscher Verband"
+      }
+    ],
+    "primary_sources": [
+      {
+        "newspaper": "Le Figaro",
+        "display_name": "Le Figaro",
+        "date": "1926-12-26",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "pages_cited": "S. 1",
+        "license": "Public Domain"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 1,
+        "qid": "Q1",
+        "newspaper": "Le Figaro",
+        "display_name": "Le Figaro",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "date": "1926-12-26"
+      }
+    ],
+    "editorial_note": "Mainz gehörte nach dem Ersten Weltkrieg zur französischen Besatzungszone im Rheinland. Gewaltsame Übergriffe und Reibereien zwischen der Zivilbevölkerung und den Besatzungstruppen waren häufig und Ausdruck der anhaltenden nationalistischen Spannungen in der Weimarer Republik. Die französischen Truppen zogen sich schließlich im Sommer 1930 vollständig aus Mainz zurück.",
+    "score": 30.0
+  },
+  {
+    "index": 3,
+    "headline": "Henry Ford blickt auf 1927",
+    "subheadline": "Prognose einer anhaltenden Hochkonjunktur — Die Auswirkungen der Fünftagewoche auf den Konsum",
+    "dateline": "Detroit, 26. Dezember.",
+    "type": "Artikel",
+    "category": "Wirtschaft",
+    "actual_words": 184,
+    "body_html": "<p>Der amerikanische Automobilfabrikant <a href=\"https://de.wikipedia.org/wiki/Henry_Ford\" target=\"_blank\" rel=\"noopener\">Henry Ford</a> hat sich zu den wirtschaftlichen Aussichten für das kommende Jahr geäußert. Wie die <em>Washington Post</em> berichtet, prognostiziert Ford für 1927 eine ungebrochene Fortsetzung der amerikanischen Hochkonjunktur.Q2 Eine Verlangsamung der Automobilproduktion stehe nicht zu befürchten, da die Kaufkraft der Bevölkerung kontinuierlich wachse.Q2</p>\n<p>Besonderes Augenmerk legt der Industrielle auf die kürzlich von ihm eingeführte Fünftagewoche. Nach Angaben der <em>Los Angeles Times</em> betonte Ford, dass mehr Freizeit unweigerlich zu einem höheren Konsum führe.Q1 Der Arbeiter benötige die Zeit, um die massenhaft produzierten Güter — allen voran das Automobil — auch nutzen oder verbrauchen zu können.Q1</p>\n<p>Unterdessen beleuchtet die Wiener <em>Neue Freie Presse</em> die wachsende Konkurrenz auf dem amerikanischen Binnenmarkt.Q3 Obwohl Ford beharrlich an seinem bewährten Einheitsmodell festhält, mehren sich branchenintern die Stimmen, die nach einer technischen und optischen Erneuerung der Fahrzeuge verlangen.Q3 Jedoch zeigt sich Ford laut dem Blatt unerschütterlich in seiner Überzeugung, dass ein niedriger Preis das entscheidende Kaufkriterium bleibe.Q3 Auch die spanische Zeitung <em>El Sol</em> greift die Ausführungen auf und verweist auf Fords Exportpläne für den europäischen Kontinent, die die dortigen Hersteller im kommenden Jahr vor erhebliche Herausforderungen stellen dürften.Q4</p>",
+    "images": [
+      {
+        "url": "images/Henry_Ford.jpg",
+        "credit": "Wikimedia Commons",
+        "source_url": "",
+        "alt_text": "Henry Ford",
+        "caption": "Henry Ford"
+      }
+    ],
+    "wikipedia_links": [
+      {
+        "term": "Henry Ford",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Henry_Ford",
+        "link_target": "Henry Ford"
+      }
+    ],
+    "primary_sources": [],
+    "footnotes": [],
+    "editorial_note": "Entgegen seiner öffentlichen Zuversicht Ende 1926 geriet Henry Fords Unternehmen 1927 in eine schwere Krise. Aufgrund drastisch sinkender Verkaufszahlen des technisch veralteten T-Modells und des massiven Drucks durch Konkurrenten wie Chevrolet musste Ford die Produktion im Mai 1927 einstellen; sie ruhte monatelang. Erst gegen Ende des Jahres 1927 brachte das Unternehmen mit dem neu konstruierten Modell A ein zeitgemäßes Fahrzeug auf den Markt.",
+    "score": 40.0
+  },
+  {
+    "index": 4,
+    "headline": "Parteikampf in der UdSSR: KP gegen Opposition",
+    "subheadline": "Schweres Vorgehen gegen die Gruppe um Trotzki — — Uglanow und Bucharin vor dem Moskauer Parteiaktiv",
+    "dateline": "Moskau, 26. Dezember.",
+    "type": "Artikel",
+    "category": "Innenpolitik",
+    "actual_words": 203,
+    "body_html": "<p>Der innerparteiliche Machtkampf in der Sowjetunion hat einen neuen Höhepunkt erreicht. Im restlos überfüllten Moskauer Haus der Gewerkschaften trat das Parteiaktiv zusammen, um über die jüngste Niederlage der Opposition auf dem erweiterten Plenum des Exekutivkomitees der Kommunistischen Internationale zu beraten.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Pravda\">[1]</a></sup> Wie die <em>Prawda</em> berichtet, eröffnete der Moskauer Parteisekretär Uglanow (Nikolai Uglanow) die Sitzung, bevor <a href=\"https://de.wikipedia.org/wiki/Nikolai_Iwanowitsch_Bucharin\" target=\"_blank\" rel=\"noopener\">Bucharin</a> (Nikolai Bucharin) in einer dreistündigen Rede die internationale Lage und die inneren Verhältnisse analysierte.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Pravda\">[1]</a></sup></p>\n<p>Die Vertreter der offiziellen Linie werfen den Führern der Opposition — namentlich Trotzki (Lew Trotzki), Kamenew (Lew Kamenew) und Sinowjew (Grigori Sinowjew) — vor, einen fraktionellen Block innerhalb der Komintern gebildet zu haben.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Pravda\">[1]</a></sup> Dies stelle einen klaren Bruch jenes Versprechens dar, welches die Oppositionsführer noch in ihrer Erklärung vom 16. Oktober abgegeben hatten.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Pravda\">[1]</a></sup> Verschiedene Parteizellen forderten die höchsten Parteiorgane auf, energische Maßnahmen zu ergreifen, um die Partei vor weiteren Störungen durch die sogenannte „<a href=\"https://de.wikipedia.org/wiki/Linke_Opposition_in_der_Sowjetunion\" target=\"_blank\" rel=\"noopener\">Vereinigte Opposition</a>“ zu schützen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Pravda\">[1]</a></sup></p>\n<p>Wie stark die Basis bereits mobilisiert ist, illustriert ein Vorfall auf einer lokalen Parteikonferenz in Moskau. Dem sowjetischen Parteiorgan zufolge rief die bloße Verlesung des Namens Sinowjew auf einer Delegiertenliste sofort tumultartige Rufe hervor: „Welcher Sinowjew?!“<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Pravda\">[1]</a></sup> Erst als klargestellt wurde, dass es sich um den Namensvetter aus einer Fabrikzelle handelte, beruhigte sich der Saal unter demonstrativem Applaus.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Pravda\">[1]</a></sup></p>",
+    "images": [
+      {
+        "url": "images/Nikolai_Iwanowitsch_Bucharin.jpg",
+        "credit": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bucharin.bra.jpg",
+        "alt_text": "Nikolai Iwanowitsch Bucharin",
+        "caption": "Nikolai Iwanowitsch Bucharin, sowjetischer Politiker und marxistischer Theoretiker"
+      }
+    ],
+    "wikipedia_links": [
+      {
+        "term": "Bucharin",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Nikolai_Iwanowitsch_Bucharin",
+        "link_target": "Nikolai Iwanowitsch Bucharin"
+      },
+      {
+        "term": "Vereinigte Opposition",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Linke_Opposition_in_der_Sowjetunion",
+        "link_target": "Linke Opposition in der Sowjetunion"
+      }
+    ],
+    "primary_sources": [
+      {
+        "newspaper": "Pravda",
+        "display_name": "Правда (Pravda)",
+        "date": "1926-12-26",
+        "url": "https://archive.org/search?query=title%3A%22Pravda%22+AND+date%3A1926-12-26",
+        "archive": "Internet Archive",
+        "pages_cited": "diverse",
+        "license": "Public Domain"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 1,
+        "qid": "Q1",
+        "newspaper": "Pravda",
+        "display_name": "Правда (Pravda)",
+        "url": "https://archive.org/search?query=title%3A%22Pravda%22+AND+date%3A1926-12-26",
+        "archive": "Internet Archive",
+        "date": "1926-12-26"
+      }
+    ],
+    "editorial_note": "Der parteiinterne Machtkampf in der Sowjetunion gipfelte Ende 1927 im endgültigen Ausschluss von Leo Trotzki, Grigori Sinowjew und Lew Kamenew aus der Kommunistischen Partei. Während Sinowjew und Kamenew später zeitweise formell rehabilitiert, jedoch in den Schauprozessen der 1930er Jahre zum Tode verurteilt wurden, musste Trotzki 1929 ins Exil gehen und wurde 1940 in Mexiko ermordet. Stalins Alleinherrschaft war damit dauerhaft gefestigt.",
+    "score": 50.0
+  },
+  {
+    "index": 5,
+    "headline": "Todesurteile in Batavia",
+    "subheadline": "Drakonische Strafen für die Rädelsführer auf Java — Massendeportationen nach Neuguinea geplant",
+    "dateline": "Batavia, 26. Dezember.",
+    "type": "Artikel",
+    "category": "Justiz & Kriminalität",
+    "actual_words": 182,
+    "body_html": "<p>Die juristische Aufarbeitung des blutigen Kommunistenaufstandes auf Java schreitet mit unnachgiebiger Härte voran. Wie <em>Le Temps</em> meldet, hat das außerordentliche Kolonialgericht in Batavia die ersten Urteile gegen die Rädelsführer der Erhebung gefällt. Mehrere Hauptangeklagte, die beschuldigt wurden, bewaffnete Angriffe auf Polizeistationen und Sabotageakte an den Eisenbahnlinien organisiert zu haben, sind zum Tode durch den Strang verurteilt worden.</p>\n<p>Die niederländische Kolonialverwaltung hat offensichtlich den Beschluss gefasst, durch ein Exempel weitere Unruhen im Keim zu ersticken.  Nach Angaben der <em>Neuen Freien Presse</em> sollen Hunderte weitere Verhaftete in Kürze in das abgelegene Internierungslager Boven-Digoel auf Neuguinea deportiert werden — eine Maßnahme, die in der einheimischen Bevölkerung auf tiefe Bestürzung stößt.</p>\n<p>Unterdessen wettert die Moskauer <em>Prawda</em> gegen das Vorgehen der Kolonialmacht und spricht von einem „Kriegszug des imperialistischen Terrors“. Die Ordnung in den Provinzen Bantam und Preanger scheint endgültig wiederhergestellt zu sein. Die starken Garnisonen der Kolonialarmee sichern alle strategischen Punkte, nachdem die verbliebenen Aufständischen in die Bergwälder zurückgedrängt wurden. Das rasche und drakonische Eingreifen der Justiz soll nun den Schlusspunkt unter eine Revolte setzen, die die niederländische Herrschaft in Ostindien für wenige Wochen empfindlich erschütterte.</p>",
+    "images": [],
+    "wikipedia_links": [],
+    "primary_sources": [],
+    "footnotes": [],
+    "editorial_note": "Der kommunistische Aufstand von 1926/1927 auf Java und Sumatra endete in einem Desaster für die Kommunistische Partei Indonesiens (PKI). Die niederländische Kolonialmacht verbannte in der Folge Tausende von Verdächtigen in das gefürchtete Internierungslager Boven-Digoel auf Neuguinea. Die PKI wurde infolgedessen im Land vollständig zerschlagen und erlangte erst nach der indonesischen Unabhängigkeit in der Nachkriegszeit wieder weitreichende politische Bedeutung.",
+    "score": 0.0
+  },
+  {
+    "index": 6,
+    "headline": "Spanien plant umfangreiche öffentliche Bauarbeiten",
+    "subheadline": "Regierung genehmigt Ausbau des Straßen- und Eisenbahnnetzes — Neue Stauseen zur Elektrifizierung",
+    "dateline": "Madrid, 26. Dezember.",
+    "type": "Artikel",
+    "category": "Wirtschaft",
+    "actual_words": 175,
+    "body_html": "<p>Die spanische Regierung unter <a href=\"https://de.wikipedia.org/wiki/Miguel_Primo_de_Rivera\" target=\"_blank\" rel=\"noopener\">General Primo de Rivera</a> hat ein umfassendes Programm zur Modernisierung der nationalen Infrastruktur vorgelegt. Wie die Madrider Zeitung <em>El Sol</em> berichtet, sieht der neue Plan des Arbeitsministers, des Grafen von Guadalhorce, erhebliche Investitionen in den Ausbau des Eisenbahnnetzes sowie in den Bau befestigter Automobilstraßen vor. Ziel der weitreichenden Maßnahmen ist es, die wirtschaftliche Erschließung der ländlichen Provinzen voranzutreiben, den Binnenhandel zu stärken und zugleich die Arbeitslosigkeit im Land zu bekämpfen.</p>\n<p>Der Pariser <em>Figaro</em> meldet ergänzend, dass insbesondere die Errichtung neuer Talsperren und Staudämme im Tal des Ebro im Mittelpunkt der Planungen steht. Diese Bauwerke sollen nicht nur die landwirtschaftliche Bewässerung in den trockenen Sommermonaten sichern, sondern auch die Elektrifizierung der angrenzenden Industriegebiete beschleunigen. Die Kosten dieses außerordentlichen Vorhabens sollen durch eine spezielle staatliche Anleihe sowie durch erhöhte Importzölle auf ausländische Fertigwaren gedeckt werden.</p>\n<p>Dem Bericht der <em>Los Angeles Times</em> zufolge betrachten internationale Investoren die ehrgeizigen Bauprogramme mit großem Interesse — es zeichnen sich lukrative Aufträge für europäische und amerikanische Maschinenbauunternehmen ab. Die Umsetzung der Arbeiten soll bereits im kommenden Frühjahr beginnen.</p>",
+    "images": [
+      {
+        "url": "images/Miguel_Primo_de_Rivera.jpg",
+        "credit": "Wikimedia Commons",
+        "source_url": "",
+        "alt_text": "Miguel Primo de Rivera",
+        "caption": "Miguel Primo de Rivera"
+      }
+    ],
+    "wikipedia_links": [
+      {
+        "term": "General Primo de Rivera",
+        "wikipedia_url": "https://de.wikipedia.org/wiki/Miguel_Primo_de_Rivera",
+        "link_target": "Miguel Primo de Rivera"
+      }
+    ],
+    "primary_sources": [],
+    "footnotes": [],
+    "editorial_note": "Die öffentlichen Bauprojekte unter der Diktatur von Miguel Primo de Rivera (1923–1930) stellten einen massiven Eingriff des Staates in die spanische Wirtschaft dar. Die Gründung der hydrografischen Konföderationen und das Straßenbauprogramm (Circuito Nacional de Firmes Especiales) modernisierten das Land erheblich; viele der damals errichteten Staudämme sind bis heute in Betrieb. Die defizitäre Finanzierung dieser Projekte führte allerdings zu einer enormen Staatsverschuldung, die 1930 maßgeblich zum Sturz der Diktatur beitrug.",
+    "score": 30.0
+  },
+  {
+    "index": 7,
+    "headline": "Weihnachtshilfe: Festmahl für Pariser Bedürftige",
+    "subheadline": "Italienische und französische Gesellschaftsdamen bedienen über zweitausend Bedürftige — Besuch des italienischen Botschafters",
+    "dateline": "Paris, 26. Dezember.",
+    "type": "Artikel",
+    "category": "Arbeit & Soziales",
+    "actual_words": 168,
+    "body_html": "<p>Ein bewegendes Schauspiel bot sich am Weihnachtstage im Pariser Ausstellungspark, als mehr als zweitausend Bedürftige zu einem großen Bankett zusammenkamen.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Wie der <em>Figaro</em> berichtet, wurde die Veranstaltung von dem vor fünf Jahren gegründeten Hilfswerk des Kardinals Ferrari ausgerichtet, das sich der weltweiten Linderung der Not verschrieben hat.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup></p>\n<p>Die geladenen Gäste — Obdachlose von den Seinebrücken, blasse Kinder, Frauen und Greise — fanden sich nach einer von Bischof Chaptal zelebrierten Messe an den reich gedeckten Tischen ein.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Bemerkenswert war die tadellose Ordnung, die unter der großen Menge herrschte; es kam zu keinerlei Gedränge.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Den Dienst an den Tischen übernahmen Damen der italienischen und Pariser Oberschicht.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Unter ihnen befanden sich die Herzogin von Lodi, die Gräfin von Saint-Aubin, Madame de Woilde-Oliveira vom argentinischen Roten Kreuz sowie Künstlerinnen wie <a href=\"https://en.wikipedia.org/wiki/Aida_Boni\" target=\"_blank\" rel=\"noopener\">Aida Boni</a> von der Pariser Oper.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Im Anschluss statteten der italienische Botschafter, Baron Romano Avezzana, und der italienische Generalkonsul der Gesellschaft einen Besuch ab.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup> Die Ärmsten der Metropole verließen das Festmahl sichtlich gestärkt von der Anteilnahme, die ihnen an diesem Tage zuteilwurde.<sup class=\"source-ref\"><a href=\"#fn-1\" id=\"fnref-1\" title=\"Le Figaro\">[1]</a></sup></p>",
+    "images": [
+      {
+        "url": "images/Aida_Boni.jpg",
+        "credit": "Wikimedia Commons",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Aida_Boni_Le_Théatre_1910.jpg",
+        "alt_text": "Aida Boni",
+        "caption": "Aida Boni"
+      }
+    ],
+    "wikipedia_links": [
+      {
+        "term": "Aida Boni",
+        "wikipedia_url": "https://en.wikipedia.org/wiki/Aida_Boni",
+        "link_target": "Aida Boni"
+      }
+    ],
+    "primary_sources": [
+      {
+        "newspaper": "Le Figaro",
+        "display_name": "Le Figaro",
+        "date": "1926-12-26",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "pages_cited": "S. 1, S. 2",
+        "license": "Public Domain"
+      }
+    ],
+    "footnotes": [
+      {
+        "id": 1,
+        "qid": "Q1",
+        "newspaper": "Le Figaro",
+        "display_name": "Le Figaro",
+        "url": "https://gallica.bnf.fr/",
+        "archive": "Gallica (BnF)",
+        "date": "1926-12-26"
+      }
+    ],
+    "editorial_note": "Das erwähnte Hilfswerk ging auf den Mailänder Erzbischof Andrea Carlo Ferrari zurück, der 1921 verstarb und sich zeitlebens für die sozial Schwachen einsetzte. Die Armut in den europäischen Metropolen war Mitte der 1920er-Jahre noch immer eine spürbare Folge der wirtschaftlichen Verwerfungen nach dem Ersten Weltkrieg. Solche großen karitativen Veranstaltungen wurden oft von ausländischen Botschaften oder internationalen Verbänden mitorganisiert, um das Ansehen der jeweiligen Diaspora im Gastland zu stärken.",
+    "score": 40.0
+  }
+]
