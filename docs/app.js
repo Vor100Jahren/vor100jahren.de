@@ -2,7 +2,7 @@
     // ═══════════════════════════════════════════════════════
     // DATA (loaded from external JSON files)
     // ═══════════════════════════════════════════════════════
-    const CACHE_VERSION = 76;
+    const CACHE_VERSION = 77;
     let EDITIONS = {};
     let CHRONIK = [];
     let SPECIALS_INDEX = [];
@@ -14,26 +14,35 @@
     async function loadEditionsIndex() {
         const resp = await fetch(`data/editions_index.json?v=${CACHE_VERSION}`);
         const index = await resp.json();
-        // Nur Ausgaben anzeigen, deren Tag+Monat <= heute (Jahr ignorieren)
+        // Nur Ausgaben anzeigen, deren Datum + 100 Jahre <= heute
         // ?preview=all zeigt alle Ausgaben ohne Einschränkung (nur lokal)
         const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
         const previewAll = isLocal && new URLSearchParams(window.location.search).get('preview') === 'all';
         const now = new Date();
+        const todayYear = now.getFullYear();
         const todayMonth = now.getMonth() + 1;
         const todayDay = now.getDate();
         const todayMinutes = now.getHours() * 60 + now.getMinutes();
         editionDates = index.dates.sort().filter(d => {
             if (previewAll) return true;
             const parts = d.split('-');
-            const m = parseInt(parts[1]);
-            const day = parseInt(parts[2]);
-            // Ausgabe sichtbar ab 00:01 am jeweiligen Tag+Monat
-            if (m < todayMonth) return true;
-            if (m === todayMonth && day < todayDay) return true;
-            if (m === todayMonth && day === todayDay && todayMinutes >= 1) return true;
-            return false;
+            const edYear = parseInt(parts[0]);
+            const edMonth = parseInt(parts[1]);
+            const edDay = parseInt(parts[2]);
+            // Ausgabe sichtbar ab 00:01 am entsprechenden Tag (Ausgabe + 100 Jahre)
+            const displayYear = edYear + 100;
+            if (displayYear < todayYear) return true;
+            if (displayYear > todayYear) return false;
+            if (edMonth < todayMonth) return true;
+            if (edMonth > todayMonth) return false;
+            if (edDay < todayDay) return true;
+            if (edDay > todayDay) return false;
+            return todayMinutes >= 1;
         });
-        currentEditionIndex = editionDates.length - 1;
+        // Default: heutiges Datum (vor 100 Jahren), sonst letzte verfügbare Ausgabe
+        const todayEdition = `${todayYear - 100}-${String(todayMonth).padStart(2, '0')}-${String(todayDay).padStart(2, '0')}`;
+        const todayIdx = editionDates.indexOf(todayEdition);
+        currentEditionIndex = todayIdx >= 0 ? todayIdx : editionDates.length - 1;
     }
 
     async function loadEdition(dateStr) {
