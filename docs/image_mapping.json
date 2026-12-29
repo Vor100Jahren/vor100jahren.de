@@ -5779,5 +5779,65 @@
     "dates_used": [
       "1926-12-31"
     ]
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Maria-Akerblom-1940s.jpg/960px-Maria-Akerblom-1940s.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Maria_Åkerblom.jpg",
+    "local_path": "images/Maria_Åkerblom.jpg",
+    "alt": "Maria Åkerblom"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/Carmi_Thompson-ggbain.34786.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Carmi_Thompson-ggbain.34786.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Carmi_Thompson.jpg",
+    "local_path": "images/Carmi_Thompson.jpg",
+    "alt": "Carmi Thompson"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/King_Zog.jpg/960px-King_Zog.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Ahmet_Zogu.jpg",
+    "local_path": "images/Ahmet_Zogu.jpg",
+    "alt": "Ahmet Zogu"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Plutarco_Elias_Calles.jpg/960px-Plutarco_Elias_Calles.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Plutarco_Elías_Calles.jpg",
+    "local_path": "images/Plutarco_Elías_Calles.jpg",
+    "alt": "Plutarco Elías Calles"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Emblem_of_the_Communist_Party_of_Czechoslovakia.svg/960px-Emblem_of_the_Communist_Party_of_Czechoslovakia.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Kommunistische_Partei_der_Tschechoslowakei.png",
+    "local_path": "images/Kommunistische_Partei_der_Tschechoslowakei.png",
+    "alt": "Kommunistische Partei der Tschechoslowakei"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Dapengmap.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Dapengmap.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Daya_Bay.png",
+    "local_path": "images/Daya_Bay.png",
+    "alt": "Daya Bay"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/PacelliBavaria1922a.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-PacelliBavaria1922a.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Apostolischer_Nuntius.jpg",
+    "local_path": "images/Apostolischer_Nuntius.jpg",
+    "alt": "Apostolischer Nuntius"
+  },
+  "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Eugeniusz_Kwiatkowski.PNG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled/800px-Eugeniusz_Kwiatkowski.PNG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled": {
+    "local_file": "Eugeniusz_Kwiatkowski.png",
+    "local_path": "images/Eugeniusz_Kwiatkowski.png",
+    "alt": "Eugeniusz Kwiatkowski"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Lab_bench.jpg/960px-Lab_bench.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Labor.jpg",
+    "local_path": "images/Labor.jpg",
+    "alt": "Labor"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/BondeCCFL601-612.1929.09.11.Cam%C3%B5es.jpg/960px-BondeCCFL601-612.1929.09.11.Cam%C3%B5es.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Schwarzhemden.jpg",
+    "local_path": "images/Schwarzhemden.jpg",
+    "alt": "Schwarzhemden"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Siege_of_Peking%2C_Boxer_Rebellion.jpg/960px-Siege_of_Peking%2C_Boxer_Rebellion.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Boxeraufstand.jpg",
+    "local_path": "images/Boxeraufstand.jpg",
+    "alt": "Boxeraufstand"
+  },
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/HH_Polizeihauptmeister_MZ.jpg/960px-HH_Polizeihauptmeister_MZ.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail": {
+    "local_file": "Schutzpolizei.jpg",
+    "local_path": "images/Schutzpolizei.jpg",
+    "alt": "Schutzpolizei"
   }
 }
